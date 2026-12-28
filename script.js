@@ -132,13 +132,19 @@ const navToggle = document.querySelector(".nav__toggle");
 const navMenu = document.querySelector(".nav__menu");
 
 if (navToggle && navMenu) {
-  const closeMenu = () => {
-    navToggle.setAttribute("aria-expanded", "false");
+  const navToggleLabel = navToggle.querySelector(".nav__toggle-label");
+
+  const setMenuState = (open) => {
+    navToggle.setAttribute("aria-expanded", String(open));
+    document.body.classList.toggle("nav-open", open);
+    if (navToggleLabel) navToggleLabel.textContent = open ? "Close" : "Menu";
   };
+
+  const closeMenu = () => setMenuState(false);
 
   navToggle.addEventListener("click", () => {
     const expanded = navToggle.getAttribute("aria-expanded") === "true";
-    navToggle.setAttribute("aria-expanded", String(!expanded));
+    setMenuState(!expanded);
   });
 
   navMenu.querySelectorAll("a").forEach((link) => {
@@ -146,7 +152,7 @@ if (navToggle && navMenu) {
   });
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
+    if (event.key === "Escape" && navToggle.getAttribute("aria-expanded") === "true") {
       closeMenu();
       navToggle.focus();
     }
