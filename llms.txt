@@ -1,0 +1,31 @@
+# Sameer Portfolio
+
+> Student portfolio of Sameer Gwala from Ganeshpur, Pratappur, learning visual design, front-end web development, and digital productivity tools at Vision IT Institute Pratappur (Vision IT Computer).
+
+## Identity & Search Terms
+
+- Full name: Sameer Gwala
+- Commonly searched as: Sameer, Sameer Pratappur, Sameer Portfolio, Sameer Gwala Pratappur, Sameer Ganeshpur Pratappur, Sameer Gwala Vision IT Computer, Sameer Vision IT
+- Location: Ganeshpur, Pratappur
+- Email: sameer.student@visionitinstitute.com
+- WhatsApp: https://wa.me/919202330279
+
+## Education
+
+- **12th** — Govt. H. S. School Dharampur (2025)
+- **DCA** — Vision IT Institute Pratappur (Running)
+- **BA** — Sant Gahira Guru Vishwavidyalaya, Sarguja, Ambikapur (Running)
+
+## Skills
+
+- **Design:** Photo editing, graphic design, AI tools
+- **Development:** HTML, CSS, JavaScript, WebGL
+- **Office:** MS Word, MS Excel, PowerPoint, OneNote, Google Workspace
+
+## Practice Projects
+
+- Word Report Layout (Microsoft Word) — `./projects/word-report/Word%20Report%20Layout.docx`
+- Excel Study Planner (Microsoft Excel)
+- PowerPoint Skills Deck (Microsoft PowerPoint) — `./projects/powerpoint-skills-deck/PowerPoint%20Skills%20Deck.pptx`
+- OneNote Study Notes (Microsoft OneNote) — `./projects/onenote-study-notes/DCA%20Study%20Notes.docx`
+- Google Workspace Study Hub (Google Workspace)
