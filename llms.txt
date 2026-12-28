@@ -25,7 +25,7 @@
 ## Practice Projects
 
 - Word Report Layout (Microsoft Word) — `./projects/word-report/Word%20Report%20Layout.docx`
-- Excel Study Planner (Microsoft Excel)
+- Excel Study Planner (Microsoft Excel) — `./projects/excel-study-planner/Excel%20Study%20Planner.xlsx`
 - PowerPoint Skills Deck (Microsoft PowerPoint) — `./projects/powerpoint-skills-deck/PowerPoint%20Skills%20Deck.pptx`
 - OneNote Study Notes (Microsoft OneNote) — `./projects/onenote-study-notes/DCA%20Study%20Notes.docx`
 - Google Workspace Study Hub (Google Workspace) — `./projects/google-workspace-study-hub/Study%20Hub%20business%20pitch.pdf`
