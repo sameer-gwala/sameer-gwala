@@ -11,4 +11,4 @@ tag = "v1"
 new_sqlite_classes = ["VisitorCounter"]
 
 [vars]
-ALLOWED_ORIGINS = "https://YOUR-SITE-DOMAIN.example"
+ALLOWED_ORIGINS = "https://sameer-gwala.vercel.app"

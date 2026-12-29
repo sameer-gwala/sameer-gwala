@@ -5,6 +5,7 @@
 ## Identity & Search Terms
 
 - Full name: Sameer Gwala
+- Website: https://sameer-gwala.vercel.app/
 - Commonly searched as: Sameer, Sameer Pratappur, Sameer Portfolio, Sameer Gwala Pratappur, Sameer Ganeshpur Pratappur, Sameer Gwala Vision IT Computer, Sameer Vision IT
 - Location: Ganeshpur, Pratappur
 - Email: sameer.student@visionitinstitute.com
@@ -24,8 +25,8 @@
 
 ## Practice Projects
 
-- Word Report Layout (Microsoft Word) — `./projects/word-report/Word%20Report%20Layout.docx`
-- Excel Study Planner (Microsoft Excel) — `./projects/excel-study-planner/Excel%20Study%20Planner.xlsx`
-- PowerPoint Skills Deck (Microsoft PowerPoint) — `./projects/powerpoint-skills-deck/PowerPoint%20Skills%20Deck.pptx`
-- OneNote Study Notes (Microsoft OneNote) — `./projects/onenote-study-notes/DCA%20Study%20Notes.docx`
-- Google Workspace Study Hub (Google Workspace) — `./projects/google-workspace-study-hub/Study%20Hub%20business%20pitch.pdf`
+- Word Report Layout (Microsoft Word) — `https://sameer-gwala.vercel.app/projects/word-report/Word%20Report%20Layout.docx`
+- Excel Study Planner (Microsoft Excel) — `https://sameer-gwala.vercel.app/projects/excel-study-planner/Excel%20Study%20Planner.xlsx`
+- PowerPoint Skills Deck (Microsoft PowerPoint) — `https://sameer-gwala.vercel.app/projects/powerpoint-skills-deck/PowerPoint%20Skills%20Deck.pptx`
+- OneNote Study Notes (Microsoft OneNote) — `https://sameer-gwala.vercel.app/projects/onenote-study-notes/DCA%20Study%20Notes.docx`
+- Google Workspace Study Hub (Google Workspace) — `https://sameer-gwala.vercel.app/projects/google-workspace-study-hub/Study%20Hub%20business%20pitch.pdf`

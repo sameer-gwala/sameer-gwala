@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# After deploying to your live domain, add:
-# Sitemap: https://YOUR-SITE-DOMAIN.example/sitemap.xml
+Sitemap: https://sameer-gwala.vercel.app/sitemap.xml
